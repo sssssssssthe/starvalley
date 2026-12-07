@@ -1,4 +1,4 @@
-# 星布谷地 · 相册自定义（Android App）
+# 星布谷地自定义照片
 
 给《星布谷地》(`com.miHoYo.Planet`) 的相册照片换上自定义图片：
 **拍照 → 保存 → 点星标收藏**，云端存下来的就是你的图（跨设备可见，保留 365 天）。
@@ -43,7 +43,7 @@ gradle :app:assembleDebug
 
 ## 3. 使用
 
-### 3.1 一次性准备（root）
+### 3.1 准备
 
 1. 设备已 root（本项目在 Kitsune Mask + Magisk 环境验证）。
 2. **给 App 授权 root**：首次打开 App 时在 Magisk/Kitsune 弹窗里允许；
@@ -59,7 +59,7 @@ gradle :app:assembleDebug
    ```
    （App 会自动优先使用 `/data/local/tmp/su`；该文件在重启后可能丢失，重跑即可。）
 
-### 3.2 日常使用
+### 3.2 使用
 
 1. 打开 App → **选择图片**（系统文件选择器）；
 2. 选择 **模糊边** 或 **裁满画幅**（预览实时切换）；
